@@ -1,3 +1,5 @@
+[[img/IMG_20190926_223530.jpg]]
+
 ## Hardware components
 
 * ESP8266 D1 mini board https://aliexpress.com/item/32651747570.html
